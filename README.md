@@ -96,6 +96,11 @@ installation for the PDF.
 * **Route studies on a CPU:** the `*_study.py` scripts of `paper_certified/`. They keep models and
   data in a scratch folder; set `FK_LORA_SCRATCH` to choose it.
 
+## Authors
+
+* Shivkumar Bammidi ([@Shiv9993](https://github.com/Shiv9993))
+* Abhishek Jangid ([@dar1k0](https://github.com/dar1k0))
+
 ## Cite
 
 Bammidi, S., & Jangid, A. (2026). *Never Forget What You Learn: FK-LoRA for Continual Learning
